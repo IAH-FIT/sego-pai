@@ -1,0 +1,6 @@
+const test = require('node:test')
+const assert = require('node:assert/strict')
+const checkout = require('../src/checkout.cjs')
+test('empty cart', () => assert.equal(checkout([]).chargeCents, 0))
+test('one item', () => assert.equal(checkout([{cents:450, quantity:1}]).chargeCents, 450))
+test('three items at 450 cents', () => assert.equal(checkout([{cents:450, quantity:3}]).chargeCents, 1350))

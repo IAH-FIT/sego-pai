@@ -1,0 +1,126 @@
+{
+  "schema_version": 2,
+  "publication_status": "published_2026-12-14",
+  "cases": [
+    {
+      "id": "export-recovery-2026-12-13",
+      "category": "product_job",
+      "task_scope": "fictional_local_single_host_sqlite_export_service",
+      "acceptance": {
+        "passed": 18,
+        "failed": 0,
+        "unexecuted": 0,
+        "unit": "independent_evaluation_check",
+        "independent_verification": "reported_in_archived_record"
+      },
+      "jobs": 1,
+      "implementation_corrections": 0,
+      "customer_charge": {
+        "value": 177,
+        "unit": "credits",
+        "settlement": "connector_reported"
+      },
+      "ready_first_observed_seconds": 465.685,
+      "supplier_cost_usd": null,
+      "customer_cost_usd": null,
+      "total_human_effort_seconds": null,
+      "matched_control": false,
+      "comparative_savings": null,
+      "evidence_path": "cases/export-recovery.md",
+      "public_reproduction": "pending"
+    },
+    {
+      "id": "documentation-packaging-2026-12-14",
+      "category": "product_job",
+      "jobs": 1,
+      "connector_tests": {
+        "passed": 1,
+        "failed": 4
+      },
+      "patch_delivered": false,
+      "customer_charge": {
+        "value": 0,
+        "unit": "credits",
+        "settlement": "connector_reported"
+      },
+      "matched_control": false,
+      "comparative_savings": null,
+      "local_fallback": true
+    }
+  ],
+  "studies": {
+    "js-2026-12-04": {
+      "1.1": {
+        "attempts": 200,
+        "outcomes": {
+          "pass": 190,
+          "empty": 6,
+          "partial": 2,
+          "timeout": 2
+        }
+      },
+      "1.0": {
+        "attempts": 200,
+        "outcomes": {
+          "pass": 172,
+          "empty": 27,
+          "partial": 1
+        }
+      }
+    },
+    "js-2026-12-05": {
+      "1.0": {
+        "attempts": 200,
+        "outcomes": {
+          "pass": 171,
+          "no_answer": 28,
+          "output_limit": 1
+        }
+      },
+      "1.1": {
+        "attempts": 200,
+        "outcomes": {
+          "pass": 191,
+          "no_answer": 6,
+          "partial": 2,
+          "stopped_budget": 1
+        }
+      },
+      "1.2": {
+        "attempts": 200,
+        "outcomes": {
+          "partial": 3,
+          "pass": 178,
+          "no_answer": 3,
+          "timeout": 16
+        }
+      }
+    },
+    "mixed-2026-12-05": {
+      "1.2": {
+        "attempts": 70,
+        "outcomes": {
+          "wrong": 1,
+          "pass": 69
+        }
+      },
+      "1.1": {
+        "attempts": 70,
+        "outcomes": {
+          "pass": 67,
+          "no_answer": 1,
+          "wrong": 2
+        }
+      },
+      "1.0": {
+        "attempts": 70,
+        "outcomes": {
+          "wrong": 2,
+          "pass": 66,
+          "no_answer": 2
+        }
+      }
+    }
+  },
+  "scope": "SEGO configurations only. Counts from recorded outcomes, not regrading. Unknown amounts are null."
+}
