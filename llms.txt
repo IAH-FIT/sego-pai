@@ -2,25 +2,27 @@
 
 > Keep the AI you love. Build with SEGO PAI. SEGO Code is a remote MCP connector: your AI sends one fix or feature with its tests and the files you approve, SEGO Code changes a private copy, runs the tests and returns a patch for you to review. Charged in credits only when the job passes; set max_credits to cap it. Available by invitation.
 
+Repository: https://github.com/IAH-FIT/sego-pai (public, no sign-in needed).
+
 Four commitments: Spend less. Get more done. Know it works. Protect your code.
 
 ## SEGO Code
 
-- [Agent guide](https://github.com/IAH-FIT/sego-pai/blob/main/AGENTS.md): fields, what actually runs, outcomes, the job loop.
-- [Quickstart](https://github.com/IAH-FIT/sego-pai/blob/main/docs/QUICKSTART.md): a broken cart example you can verify offline.
+- [Agent guide](https://raw.githubusercontent.com/IAH-FIT/sego-pai/main/AGENTS.md): fields, what actually runs, outcomes, the job loop.
+- [Quickstart](https://raw.githubusercontent.com/IAH-FIT/sego-pai/main/docs/QUICKSTART.md): a broken cart example you can verify offline.
 - MCP endpoint: https://mcp.segopai.ai/mcp
 - [Request an invitation](https://segopai.ai/early-access/)
 
 ## Evidence
 
-- [ModelBench summary and recount](https://github.com/IAH-FIT/sego-pai/blob/main/modelbench/README.md): every failure counts; studies are never combined.
-- [Recorded outcomes (CSV)](https://github.com/IAH-FIT/sego-pai/blob/main/modelbench/runs.csv)
-- [Results (JSON)](https://github.com/IAH-FIT/sego-pai/blob/main/modelbench/results.json)
+- [ModelBench summary and recount](https://raw.githubusercontent.com/IAH-FIT/sego-pai/main/modelbench/README.md): every failure counts; studies are never combined.
+- [Recorded outcomes (CSV)](https://raw.githubusercontent.com/IAH-FIT/sego-pai/main/modelbench/runs.csv)
+- [Results (JSON)](https://raw.githubusercontent.com/IAH-FIT/sego-pai/main/modelbench/results.json)
 - [Full ModelBench report](https://segopai.ai/modelbench/)
 
 ## Privacy
 
-- [Privacy guide](https://github.com/IAH-FIT/sego-pai/blob/main/docs/PRIVACY.md)
+- [Privacy guide](https://raw.githubusercontent.com/IAH-FIT/sego-pai/main/docs/PRIVACY.md)
 - [Privacy Policy](https://segopai.ai/privacy/): the governing statement. Questions: privacy@segopai.ai
 
 ## Optional
